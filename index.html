@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050b13">
+  <title>THE INDEX</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="symbol">I</div>
+      <div>
+        <small>THE CITY // DIRECTIVE NETWORK</small>
+        <h1>THE INDEX</h1>
+      </div>
+      <span class="status">● CONNECTED</span>
+    </header>
+
+    <section class="intro">
+      <small>DAILY ISSUANCE</small>
+      <h2>A Prescript has<br>been prepared.</h2>
+      <p>Your instruction for today is recorded below.</p>
+    </section>
+
+    <section class="document">
+      <div class="dochead">
+        <span>PRESCRIPT // <span id="date"></span></span>
+        <span id="number"></span>
+      </div>
+      <div class="line"></div>
+      <p id="prescript">Establishing connection...</p>
+      <div class="line"></div>
+      <div class="docfoot">
+        <span>COMPLIANCE IS OPTIONAL.</span>
+        <span>— THE INDEX</span>
+      </div>
+    </section>
+
+    <nav>
+      <button id="archiveButton">VIEW ARCHIVE ＋</button>
+      <button id="aboutButton">ABOUT THE INDEX ↗</button>
+    </nav>
+
+    <section id="archive" hidden>
+      <h2>ARCHIVE</h2>
+      <div id="entries"></div>
+      <small>Records are saved in this browser.</small>
+    </section>
+
+    <footer>INDEX // DAILY PRESCRIPT SERVICE</footer>
+  </main>
+
+  <dialog id="about">
+    <button id="close" class="close">×</button>
+    <small>SYSTEM NOTICE</small>
+    <h2>About the Prescripts</h2>
+    <p>A new fictional Prescript is generated for each calendar day.</p>
+    <p>This is an unofficial fan-made project inspired by Project Moon. Never follow an instruction that could put you or someone else at risk.</p>
+  </dialog>
+</body>
+</html>
